@@ -123,3 +123,13 @@ while(left<right):
         left += 1
         
 print(res_list)
+
+
+# Rotate a List by one place
+
+li_one = [1,2,3,6,8,9]
+res_list = [9,1,2,3,6,8]
+
+last_ele = li_one.pop()
+li_one.insert(0, last_ele)
+print('Result List -- ',li_one)
