@@ -133,3 +133,16 @@ res_list = [9,1,2,3,6,8]
 last_ele = li_one.pop()
 li_one.insert(0, last_ele)
 print('Result List -- ',li_one)
+
+
+# Merge two sorted list and remove duplicate
+li_one = [1,2,3,4]
+li_two = [2,4,5,7]
+
+res_li = []
+
+for num in li_one + li_two:
+  if num not in res_li:
+    res_li.append(num)
+
+print(sorted(res_li))
